@@ -12,7 +12,7 @@
 ---
 
 ## Live Preview
-* **Live URL:** [https://github.io](https://github.io)](https://dejeneto.github.io/ifoman-tech/)
+* **Live URL:** [https://github.io](https://github.io)(https://dejeneto.github.io/ifoman-tech/)
 * **Features:** Light/dark theme switcher, trilingual support (English, Afaan Oromoo, Amharic), and responsive mobile navigation [0.1.10].
 
 ## Ecosystem & Focus Areas
