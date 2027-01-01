@@ -5,14 +5,14 @@
   <p>Official web portal showcasing our digital ecosystem, active builds, and business solutions.</p>
 
   <p>
-    <a href="https://github.io"><strong>🌐 View Live Website »</strong></a>
+    <a [href="https://github.io](https://dejeneto.github.io/ifoman-tech/)"><strong>🌐 View Live Website »</strong></a>
   </p>
 </div>
 
 ---
 
 ## Live Preview
-* **Live URL:** [https://github.io](https://github.io)
+* **Live URL:** [https://github.io](https://github.io)](https://dejeneto.github.io/ifoman-tech/)
 * **Features:** Light/dark theme switcher, trilingual support (English, Afaan Oromoo, Amharic), and responsive mobile navigation [0.1.10].
 
 ## Ecosystem & Focus Areas
