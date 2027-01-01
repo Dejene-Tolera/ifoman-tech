@@ -30,7 +30,7 @@
 
 Contact
 
-• General Manager: Dejene Tolera
+• CEO: Dejene Tolera
 • Phone: +251 923 885 424
 • Email: dejenetolera47@gmail.com
 • Location: Addis Ababa, Ethiopia
