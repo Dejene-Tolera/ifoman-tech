@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="static/Ifan_tech_logo.png" alt="Ifoman Logo" width="240" />
+  <img src="static/ifan_tech_logo_white.png" alt="Ifoman Logo" width="240" />
 
   <h1>Ifoman Corporate Website</h1>
   <p>Official web portal showcasing our digital ecosystem, active builds, and business solutions.</p>
